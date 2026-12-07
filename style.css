@@ -1,0 +1,61 @@
+/* Custom AllTrails Inspired Theme Styles */
+
+:root {
+    --forest-green: #2b5329;
+    --forest-dark: #1e3c1c;
+    --forest-light: #4c8c48;
+    --bg-light-cream: #f4f6f4;
+}
+
+body {
+    background-color: var(--bg-light-cream);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+}
+
+/* Forest Theme Utilities */
+.bg-forest {
+    background-color: var(--forest-green) !important;
+}
+
+.text-forest {
+    color: var(--forest-green) !important;
+}
+
+.btn-forest {
+    background-color: var(--forest-green);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-forest:hover {
+    background-color: var(--forest-dark);
+    color: #ffffff;
+}
+
+/* Hero Banner Styling */
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Trek Cards Hover Effect */
+.trek-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.trek-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Custom Card & Table Spacing */
+.card {
+    border-radius: 1rem;
+}
+
+table th, table td {
+    vertical-align: middle;
+}
